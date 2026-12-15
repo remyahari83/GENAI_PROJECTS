@@ -1,0 +1,8 @@
+empid,employee_name,department,email
+4601,   Rutvika,        IT,             rutvika.girish@novatech.com
+8666,   Shiva,          Hardware,       shiva.girish@novatech.com
+9999,   Martha,         Scrum,          martha.fox@novatech.com
+2222,   Sam,            Scrum,          sam.harris@novatech.com
+8668,"	Remya","		IT","		remya.hari@novatech.com"
+8667,"	Arun","		Finance","	arun.sarja@novatech.com"
+8668,"	Priya","		HR"," 		priya.ram@novatech.com"

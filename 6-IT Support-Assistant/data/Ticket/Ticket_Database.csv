@@ -1,0 +1,7 @@
+ticketid,requestor,requestor_empid,source,issue_category,description,status,priority, Assignee
+SA00001,Rutvika,4601,Jira,Vpn,Vpn Access issue,Pending,High,Jake
+SA00002,Shiva,8666,Jira,Laptop,Laptop slowness issue,Closed,High,Civon
+SA00003,Martha,9999,Jira,Email,Email sync issue,WIP,Medium,Meera
+SA00004,Sam,2222,Jira,MFA,MFA issue,Pending,High,Suma
+SA00005,Martha,9999,jira,MFA,i am facing mfa issue. unable to get otp.,Open,Medium,Unassigned
+SA00006,Rutvika,4601,jira,Laptop,My laptop is slow from morning. please suggest solution.,Open,Medium,Unassigned
